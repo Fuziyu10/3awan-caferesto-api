@@ -44,7 +44,7 @@ CORS(
 Base.metadata.create_all(bind=engine)
 
 # Daftarkan blueprint
-app.register_blueprint(web, url_prefix="/api")
+app.register_blueprint(web)
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
